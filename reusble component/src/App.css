@@ -1,0 +1,21 @@
+#blue{
+  color:blue;
+  font-size: 2rem;
+  font-family: 'Gill Sans', sans-serif;
+}
+
+#yellow{
+  color:yellow;
+  font-size: 2rem;
+  font-family:Verdana, Geneva, Tahoma, sans-serif;
+
+}
+#white{
+  text-align: center;
+  font-size: 2rem;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+body{
+  background-color:black;
+
+}
